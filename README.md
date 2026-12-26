@@ -11,11 +11,11 @@ Programador en Zarautz. Construyo cosas con código e IA, y lo cuento en **[cafe
 
 ### Últimos posts del blog
 <!-- BLOG-POST-LIST:START -->
+- [La ola que parecía humo: cómo hago un vídeo con IA entre mi portátil y la nube](https://cafeandcode.com/hacer-video-con-ia-en-la-nube/)
+- [El robot que jugó miles de carreras y no supo decirme si era divertido: cómo hice un juego con IA](https://cafeandcode.com/hacer-un-juego-con-ia/)
 - [Vídeos explicativos y vídeos con IA: qué sale gratis y qué no](https://cafeandcode.com/videos-explicativos-gratis-ia/)
 - [Quería entender la noticia de Riemann: esto es lo que descubrí](https://cafeandcode.com/hipotesis-de-riemann-ia/)
 - [La melodía que nadie cantó: cuando un error de mi app resultó ser una buena idea](https://cafeandcode.com/strudel-beatbox-app/)
-- [Todos los enchufes funcionan: por qué sigo revisando el código que escribe la IA](https://cafeandcode.com/revisar-codigo-ia/)
-- [Tres días de specs y una tarde de prueba: cómo convierto mis posts en vídeos con IA](https://cafeandcode.com/convertir-post-en-video-con-ia/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Dónde encontrarme
